@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    background: #f7f7f7;
+}
+
+.Card{
+    background: black;
+    height: 80vh;
+    width: 520px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 15px aqua;
+    transition: transform 0.3s;
+}
+
+#header{
+    font-size: 72px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    text-shadow: 20px;
+    text-shadow: color(srgb red green blue);
+    color: #f7f7f7;
+    font-weight: bold;
+
+}
+
+#sub_head{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    justify-content: center;
+    display: flexbox;
+    color: #f7f7f7;
+    margin-top: 5px;
+
+}
+
+.InputField{
+    height: 25px;
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    filter: blur(2px);
+    
+}
+
+button{
+    width: 100%;
+    padding: 8px;
+    margin-top: 15px;
+    border: 2px;
+    background-color: grey;
+    color: aqua;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.InputField:hover{
+    height: 5vh;
+    background: linear-gradient(lightblue, grey);
+    filter: blur(0);
+}
+
+.Card:hover{
+    background:linear-gradient(grey, black, aqua);
+    transform:scale(1.05);
+
+}
+
+.button:hover{
+    transform: scale(1.05);
+    height:5vh ;
+    background: linear-gradient(lightgreen, darkblue);
+
+}

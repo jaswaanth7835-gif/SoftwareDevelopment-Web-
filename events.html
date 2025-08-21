@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Events</title> 
+</head> 
+<body>
+    <!-- Message -->
+    <p id="msg">Hello</p>
+    <button id="btnClick">Click me</button>
+
+    <!-- Input -->
+    <input type="text" id="myInput" placeholder="Type Something">
+    <p id="output"></p>
+
+    <!-- Box -->
+    <div id="box" style="width: 100px; height: 100px; background: blue;"></div>
+
+    <!-- Script -->
+    <script src="events.js"></script>
+    <script>
+        // Button click
+        document.getElementById("btnClick").addEventListener("click", changeText);
+
+        // Input typing example
+        document.getElementById("myInput").addEventListener("input", function() {
+            document.getElementById("output").textContent = this.value;
+        });
+
+        // Box hover effect (optional)
+        const box = document.getElementById("box");
+        box.addEventListener("mouseenter", () => {
+            box.style.transform = "scale(1.2)";
+            box.style.transition = "transform 0.2s ease";
+        });
+        box.addEventListener("mouseleave", () => {
+            box.style.transform = "scale(1)";
+        });
+    </script>
+</body>
+</html>
+
